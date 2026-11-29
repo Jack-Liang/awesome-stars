@@ -812,6 +812,8 @@
 
 ## others 
 
+- [CGandGameEngineLearner/goldbach-proofs](https://github.com/CGandGameEngineLearner/goldbach-proofs) - Goldbach 开放数学猜想协作平台 · 数学家指导研究路线，人人可用自己的 AI Agent 提交证明，Lean 4 核验。Open collaboration on mathematical conjectures, starting with Strong Goldbach.
+- [sandraros/abap-CSR](https://github.com/sandraros/abap-CSR) - ABAP Charset Recognizer (ICU)
 - [fengjicheng/mcp-gui](https://github.com/fengjicheng/mcp-gui) - 
 - [imran136/zdtp_massdownload](https://github.com/imran136/zdtp_massdownload) - Abap
 - [SAP-samples/abap-platform-rap-workshops](https://github.com/SAP-samples/abap-platform-rap-workshops) - This repository contains materials for workshops about the ABAP RESTful Application Programming Model (RAP).
