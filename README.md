@@ -18,6 +18,7 @@
 - [JavaScript](#javascript)
 - [Jupyter Notebook](#jupyter-notebook)
 - [Kotlin](#kotlin)
+- [Lean](#lean)
 - [MDX](#mdx)
 - [Markdown](#markdown)
 - [Others](#others)
@@ -37,6 +38,7 @@
 
 ## ABAP 
 
+- [sandraros/abap-CSR](https://github.com/sandraros/abap-CSR) - ABAP Charset Recognizer (ICU)
 - [silvius1996/claude-sap-kit](https://github.com/silvius1996/claude-sap-kit) - Claude Code plugin + ARC-1 extension + ABAP kit: run SAP reports, preview NAST print output as PDF, edit SmartForms and AdobeForms as XML
 - [imran136/zdtp_massdownload](https://github.com/imran136/zdtp_massdownload) - Abap
 - [SAP-samples/abap-platform-rap-workshops](https://github.com/SAP-samples/abap-platform-rap-workshops) - This repository contains materials for workshops about the ABAP RESTful Application Programming Model (RAP).
@@ -69,7 +71,6 @@
 - [zvikesh/open-sql](https://github.com/zvikesh/open-sql) - SAP Open SQL 7.4+
 - [keremkoseoglu/ABAP-Library](https://github.com/keremkoseoglu/ABAP-Library) - Useful ABAP code snippets
 - [cesar-sap/abap_fm_json](https://github.com/cesar-sap/abap_fm_json) - JSON adapter for ABAP Function Modules.
-- [abap2UI5/abap2UI5](https://github.com/abap2UI5/abap2UI5) - Build UI5 Apps Purely in ABAP
 - [SAP-archive/fiori-elements-opensap](https://github.com/SAP-archive/fiori-elements-opensap) - This repository offers optional hands-on exercises for the free openSAP course "Developing and Extending SAP Fiori Elements Apps."
 - [SAP-samples/abap-cheat-sheets](https://github.com/SAP-samples/abap-cheat-sheets) - Explore ABAP syntax in a nutshell supported by executable demo examples.
 - [marianfoo/ztoad](https://github.com/marianfoo/ztoad) - ABAP Open SQL Editor
@@ -182,6 +183,7 @@
 
 - [Yu9191/wloc](https://github.com/Yu9191/wloc) - 修改 Apple 网络定位（gs-loc）返回坐标 · 支持 Surge / Quantumult X / Loon / Stash · 快捷指令一键设置/恢复定位
 - [vikiboss/r2-web](https://github.com/vikiboss/r2-web) - 📁 轻盈优雅的 Web 原生 Cloudflare R2 桶文件管理器，一切皆在浏览器中完成。 | 📁 A lightweight, elegant, pure-browser Cloudflare R2 file manager. Everything happens right in your browser.
+- [abap2UI5/abap2UI5](https://github.com/abap2UI5/abap2UI5) - Build UI5 Apps Purely in ABAP
 - [marianfoo/sap-ai-mcp-servers](https://github.com/marianfoo/sap-ai-mcp-servers) - A complete list of SAP MCP Servers and SAP AI Skills
 - [thedevs-network/kutt](https://github.com/thedevs-network/kutt) - Free Modern URL Shortener.
 - [mschwarzmueller/nextjs-course-code](https://github.com/mschwarzmueller/nextjs-course-code) - Source code for my NextJS course (https://acad.link/nextjs)
@@ -220,6 +222,10 @@
 ## Kotlin 
 
 - [TermoraDev/termora](https://github.com/TermoraDev/termora) - Termora is a terminal emulator and SSH client for Windows, macOS and Linux.
+
+## Lean 
+
+- [CGandGameEngineLearner/goldbach-proofs](https://github.com/CGandGameEngineLearner/goldbach-proofs) - Goldbach 开放数学猜想协作平台 · 数学家指导研究路线，人人可用自己的 AI Agent 提交证明，Lean 4 核验。Open collaboration on mathematical conjectures, starting with Strong Goldbach.
 
 ## MDX 
 
