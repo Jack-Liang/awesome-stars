@@ -37,6 +37,7 @@
 
 ## ABAP 
 
+- [Marc-Bernard-Tools/ABAP-Tools-for-abapGit](https://github.com/Marc-Bernard-Tools/ABAP-Tools-for-abapGit) - Little helpers to work with abapGit
 - [OlegBash599/AnyTabUpdateTask](https://github.com/OlegBash599/AnyTabUpdateTask) - Utility for DataBase Changes in Update Task
 - [ZEdwin/ZTCT](https://github.com/ZEdwin/ZTCT) - ZTCT - Transport Checking Tool (Object Level)
 - [sandraros/abap-CSR](https://github.com/sandraros/abap-CSR) - ABAP Charset Recognizer (ICU)
@@ -185,8 +186,8 @@
 
 ## JavaScript 
 
+- [secondsky/sap-skills](https://github.com/secondsky/sap-skills) - Production-ready plugins for SAP development with AI coding assistants — BTP, CAP, Fiori, ABAP, HANA, Analytics Cloud, Datasphere, and more
 - [kubai087/kubai-icons](https://github.com/kubai087/kubai-icons) - An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 5,300+ open-source icons for React, Vue, Svelte, Solid, SwiftUI and SVG, an
-- [Yu9191/wloc](https://github.com/Yu9191/wloc) - 修改 Apple 网络定位（gs-loc）返回坐标 · 支持 Surge / Quantumult X / Loon / Stash · 快捷指令一键设置/恢复定位
 - [vikiboss/r2-web](https://github.com/vikiboss/r2-web) - 📁 轻盈优雅的 Web 原生 Cloudflare R2 桶文件管理器，一切皆在浏览器中完成。 | 📁 A lightweight, elegant, pure-browser Cloudflare R2 file manager. Everything happens right in your browser.
 - [abap2UI5/abap2UI5](https://github.com/abap2UI5/abap2UI5) - Build UI5 Apps Purely in ABAP
 - [marianfoo/sap-ai-mcp-servers](https://github.com/marianfoo/sap-ai-mcp-servers) - A complete list of SAP MCP Servers and SAP AI Skills
@@ -214,6 +215,7 @@
 
 ## Jupyter Notebook 
 
+- [datawhalechina/diy-llm](https://github.com/datawhalechina/diy-llm) - Covers pre-training data, Tokenizer, Transformer, MoE,distributed training, Scaling Laws, inference & alignment .6 progressive code assignments for full-stack LLM learning   |  涵盖预训练数据、分词器、Transformer
 - [sap-tutorials/Tutorials](https://github.com/sap-tutorials/Tutorials) - Tutorials on sap.com
 - [datawhalechina/happy-llm](https://github.com/datawhalechina/happy-llm) - 📚 从零开始构建大模型
 - [datawhalechina/llm-cookbook](https://github.com/datawhalechina/llm-cookbook) - 面向开发者的 LLM 入门教程，吴恩达大模型系列课程中文版
@@ -231,7 +233,7 @@
 
 ## Lean 
 
-- [CGandGameEngineLearner/goldbach-proofs](https://github.com/CGandGameEngineLearner/goldbach-proofs) - Goldbach 开放数学猜想协作平台 · 数学家指导研究路线，人人可用自己的 AI Agent 提交证明，Lean 4 核验。Open collaboration on mathematical conjectures, starting with Strong Goldbach.
+- [CGandGameEngineLearner/goldbach-proofs](https://github.com/CGandGameEngineLearner/goldbach-proofs) - Goldbach Proofs开放数学猜想协作平台 · 数学家指导研究路线，人人可用自己的 AI Agent 提交证明，Lean 4 核验。Open collaboration on mathematical conjectures, starting with Strong Goldbach.
 
 ## MDX 
 
@@ -313,7 +315,7 @@
 - [datawhalechina/hello-claw](https://github.com/datawhalechina/hello-claw) - 哈喽！龙虾 🙋‍♀️ Adopt from scratch and build your first claw 🦞 来领养你的第一只龙虾！
 - [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) - 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程
 - [rendercv/rendercv](https://github.com/rendercv/rendercv) - Resume builder for academics and engineers
-- [droidrun/mobilerun](https://github.com/droidrun/mobilerun) - Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate cloud phone fleets at scale. Automate app workflows, test ap
+- [droidrun/mobilerun](https://github.com/droidrun/mobilerun) - Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate workflows across cloud phone fleets. Run mobile tests and ph
 - [zhinianboke/xianyu-auto-reply](https://github.com/zhinianboke/xianyu-auto-reply) - 闲鱼自动回复管理系统是一个基于 Python + FastAPI 开发的自动化客服系统，专为闲鱼平台设计。系统通过 WebSocket 连接闲鱼服务器，实时接收和处理消息，提供智能化的自动回复服务。同时集成闲鱼自动发货，自动评价，自动擦亮等功能，实现闲鱼虚拟商品自动化流程。
 - [Vector-Wangel/XLeRobot](https://github.com/Vector-Wangel/XLeRobot) - XLeRobot: Practical Dual-Arm Mobile Home Robot for $660
 - [vastsa/FileCodeBox](https://github.com/vastsa/FileCodeBox) - 文件快递柜-匿名口令分享文本，文件，像拿快递一样取文件（FileCodeBox - File Express Cabinet - Anonymous Passcode Sharing Text, Files, Like Taking Express Delivery for Files）
