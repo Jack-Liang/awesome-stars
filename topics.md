@@ -106,6 +106,7 @@
 - [monitoring](#monitoring)
 - [mysql](#mysql)
 - [nextjs](#nextjs)
+- [nlp](#nlp)
 - [no-code](#no-code)
 - [node](#node)
 - [nodejs](#nodejs)
@@ -230,6 +231,7 @@
 ## ai-agents 
 
 - [kubai087/kubai-icons](https://github.com/kubai087/kubai-icons) - An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 5,300+ open-source icons for React, Vue, Svelte, Solid, SwiftUI and SVG, an
+- [CGandGameEngineLearner/goldbach-proofs](https://github.com/CGandGameEngineLearner/goldbach-proofs) - Goldbach Proofs开放数学猜想协作平台 · 数学家指导研究路线，人人可用自己的 AI Agent 提交证明，Lean 4 核验。Open collaboration on mathematical conjectures, starting with Strong Goldbach.
 - [mochow13/keen-code](https://github.com/mochow13/keen-code) - A context-aware terminal-based coding agent written in Go. Supports multiple-providers, MCPs, Subagents, Agent Skills, controllable tool output retention, hashline edits, and more.
 - [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) - The agent that grows with you
 - [pascalorg/editor](https://github.com/pascalorg/editor) - Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.
@@ -704,6 +706,7 @@
 
 ## llm 
 
+- [datawhalechina/diy-llm](https://github.com/datawhalechina/diy-llm) - Covers pre-training data, Tokenizer, Transformer, MoE,distributed training, Scaling Laws, inference & alignment .6 progressive code assignments for full-stack LLM learning   |  涵盖预训练数据、分词器、Transformer
 - [ChenLiu-1996/figures4papers](https://github.com/ChenLiu-1996/figures4papers) - My Python scripts to make high-quality figures for publications in top AI conferences and journals.
 - [enricoandreoli/adt-rfc-bridge](https://github.com/enricoandreoli/adt-rfc-bridge) - Use Claude for SAP ABAP development on RFC-only / SAProuter systems: a local HTTP-&gt;RFC bridge that lets vsp (and any HTTP-only ADT client) tunnel ADT REST through SADT_REST_RFC_ENDPOINT via PyRFC.
 - [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) - The agent that grows with you
@@ -814,6 +817,10 @@
 - [CapSoftware/Cap](https://github.com/CapSoftware/Cap) - Open source Loom alternative. Beautiful, shareable screen recordings.
 - [transitive-bullshit/nextjs-notion-starter-kit](https://github.com/transitive-bullshit/nextjs-notion-starter-kit) - Deploy your own Notion-powered website in minutes with Next.js and Vercel.
 
+## nlp 
+
+- [datawhalechina/diy-llm](https://github.com/datawhalechina/diy-llm) - Covers pre-training data, Tokenizer, Transformer, MoE,distributed training, Scaling Laws, inference & alignment .6 progressive code assignments for full-stack LLM learning   |  涵盖预训练数据、分词器、Transformer
+
 ## no-code 
 
 - [nndeploy/nndeploy](https://github.com/nndeploy/nndeploy) - 一款简单易用和高性能的AI部署框架 | An Easy-to-Use and High-Performance AI Deployment Framework
@@ -872,7 +879,6 @@
 - [ZEdwin/ZTCT](https://github.com/ZEdwin/ZTCT) - ZTCT - Transport Checking Tool (Object Level)
 - [lemaiwo/btp-dynamic-multiagent-app](https://github.com/lemaiwo/btp-dynamic-multiagent-app) - 
 - [zai-org/ZCode](https://github.com/zai-org/ZCode) - Z.ai's coding agent harness. Powerful, intelligent, extensible.
-- [CGandGameEngineLearner/goldbach-proofs](https://github.com/CGandGameEngineLearner/goldbach-proofs) - Goldbach 开放数学猜想协作平台 · 数学家指导研究路线，人人可用自己的 AI Agent 提交证明，Lean 4 核验。Open collaboration on mathematical conjectures, starting with Strong Goldbach.
 - [sandraros/abap-CSR](https://github.com/sandraros/abap-CSR) - ABAP Charset Recognizer (ICU)
 - [fengjicheng/mcp-gui](https://github.com/fengjicheng/mcp-gui) - 
 - [imran136/zdtp_massdownload](https://github.com/imran136/zdtp_massdownload) - Abap
@@ -899,7 +905,6 @@
 - [b-tocs/abap_btocs_core](https://github.com/b-tocs/abap_btocs_core) - 
 - [jasper07/Teched17](https://github.com/jasper07/Teched17) - Code for the demo I gave at SAP TechEd 2017
 - [boy0korea/ABAP2XLSX_HELPER](https://github.com/boy0korea/ABAP2XLSX_HELPER) - abap2xlsx helper
-- [Yu9191/wloc](https://github.com/Yu9191/wloc) - 修改 Apple 网络定位（gs-loc）返回坐标 · 支持 Surge / Quantumult X / Loon / Stash · 快捷指令一键设置/恢复定位
 - [WegnerDan/abapMermaid](https://github.com/WegnerDan/abapMermaid) - Integrate Mermaid Diagrams in SAP GUI Containers
 - [SAP/abap-open-source-namespaces](https://github.com/SAP/abap-open-source-namespaces) - ABAP open source projects can register own namespaces. This repository lists all known ones and provides development and repair keys for the ABAP Cloud Developer Trial system.
 - [Nutlope/hallmark](https://github.com/Nutlope/hallmark) - Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
