@@ -872,6 +872,8 @@
 
 ## others 
 
+- [gprs555/abap-soql-query](https://github.com/gprs555/abap-soql-query) - ABAP Tool for SOQL Query
+- [lamwassi/collect_abap](https://github.com/lamwassi/collect_abap) - 
 - [201853910/VMwareWorkstation](https://github.com/201853910/VMwareWorkstation) - 手动上传官网的VMwareWorkstation安装包
 - [OlegBash599/AnyTabUpdateTask](https://github.com/OlegBash599/AnyTabUpdateTask) - Utility for DataBase Changes in Update Task
 - [abapify/adt-cli](https://github.com/abapify/adt-cli) - ABAP-relevant JS packages
