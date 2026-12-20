@@ -37,6 +37,7 @@
 
 ## ABAP 
 
+- [gprs555/abap-soql-query](https://github.com/gprs555/abap-soql-query) - ABAP Tool for SOQL Query
 - [Marc-Bernard-Tools/ABAP-Tools-for-abapGit](https://github.com/Marc-Bernard-Tools/ABAP-Tools-for-abapGit) - Little helpers to work with abapGit
 - [OlegBash599/AnyTabUpdateTask](https://github.com/OlegBash599/AnyTabUpdateTask) - Utility for DataBase Changes in Update Task
 - [ZEdwin/ZTCT](https://github.com/ZEdwin/ZTCT) - ZTCT - Transport Checking Tool (Object Level)
@@ -293,6 +294,7 @@
 
 ## Python 
 
+- [lamwassi/collect_abap](https://github.com/lamwassi/collect_abap) - 
 - [paperswithbacktest/awesome-systematic-trading](https://github.com/paperswithbacktest/awesome-systematic-trading) - A curated list of awesome libraries, packages, strategies, books, blogs, tutorials for systematic trading.
 - [Usagi-org/ai-goofish-monitor](https://github.com/Usagi-org/ai-goofish-monitor) - 基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。
 - [phone-harness/phone-harness](https://github.com/phone-harness/phone-harness) - let your agent control your phone
