@@ -387,6 +387,7 @@
 
 ## TypeScript 
 
+- [williansaez/abap-adt-mcp](https://github.com/williansaez/abap-adt-mcp) - ABAP development from Claude and other MCP hosts: read and write source, transports, unit tests, ATC, dumps, debugger. Multi-system, with server-side guard rails.
 - [abapify/adt-cli](https://github.com/abapify/adt-cli) - ABAP-relevant JS packages
 - [davidmonterocrespo24/velxio](https://github.com/davidmonterocrespo24/velxio) - Emulate Arduino, ESP32 & Raspberry Pi. in your browser. Write code, compile, and run on 19 real boards — Arduino Uno, ESP32, ESP32-C3, Raspberry Pi Pico, Raspberry Pi 3, and more. No hardware, no clou
 - [zai-org/ZCode](https://github.com/zai-org/ZCode) - Z.ai's coding agent harness. Powerful, intelligent, extensible.
