@@ -36,6 +36,7 @@
 
 ## ABAP 
 
+- [victorizbitskiy/ziyf](https://github.com/victorizbitskiy/ziyf) - ABAP implementation of "In Your Face" VS Code extention for se38 tcode
 - [abapify/case](https://github.com/abapify/case) - Case convertors
 - [gprs555/abap-soql-query](https://github.com/gprs555/abap-soql-query) - ABAP Tool for SOQL Query
 - [Marc-Bernard-Tools/ABAP-Tools-for-abapGit](https://github.com/Marc-Bernard-Tools/ABAP-Tools-for-abapGit) - Little helpers to work with abapGit
@@ -288,7 +289,7 @@
 
 ## PowerShell 
 
-- [Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat) - A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutter and customize your Windows experience. Wi
+- [Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat) - A lightweight, easy-to-use PowerShell script that helps you declutter and customize Windows 10 and 11. Remove preinstalled apps, disable telemetry, get rid of ads and suggestions, and much more.
 
 ## Python 
 
