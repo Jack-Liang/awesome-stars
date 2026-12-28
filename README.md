@@ -150,7 +150,7 @@
 - [egoist/mygo](https://github.com/egoist/mygo) - Develop desktop apps with native UI or web frontend in Go
 - [t8y2/motty](https://github.com/t8y2/motty) - SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.
 - [fengjicheng/mcp-gui](https://github.com/fengjicheng/mcp-gui) - 
-- [mochow13/keen-code](https://github.com/mochow13/keen-code) - A context-aware terminal-based coding agent written in Go. Supports multiple-providers, MCPs, Subagents, Agent Skills, controllable tool output retention, hashline edits, and more.
+- [mochow13/keen-code](https://github.com/mochow13/keen-code) - Terminal coding agent in Go that treats context as a budget: lean TurnMemory, tool history you control, skill-driven MCP without schema bloat. Bring your own keys.
 - [fastclaw-ai/clawhost](https://github.com/fastclaw-ai/clawhost) - openclaw hosting service
 - [oisee/vibing-steampunk](https://github.com/oisee/vibing-steampunk) - vs-punk: ADT to MCP bridge - Vibe code in ABAP / AMDP
 - [MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui) - Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)
@@ -294,10 +294,11 @@
 
 ## Python 
 
+- [yanggoumao2/paperscroll](https://github.com/yanggoumao2/paperscroll) - Scroll new papers like short videos: arXiv, bioRxiv and top venues in a private, self-hosted feed (desktop, Android, iPhone)
 - [datawhalechina/how-agentic](https://github.com/datawhalechina/how-agentic) - 📚 《从零开始设计智能体》
 - [lamwassi/collect_abap](https://github.com/lamwassi/collect_abap) - 
 - [paperswithbacktest/awesome-systematic-trading](https://github.com/paperswithbacktest/awesome-systematic-trading) - A curated list of awesome libraries, packages, strategies, books, blogs, tutorials for systematic trading.
-- [Usagi-org/ai-goofish-monitor](https://github.com/Usagi-org/ai-goofish-monitor) - 基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。
+- [Usagi-org/ai-goofish-monitor](https://github.com/Usagi-org/ai-goofish-monitor) - 基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。商业版请访问 https://mygoofish.com
 - [phone-harness/phone-harness](https://github.com/phone-harness/phone-harness) - let your agent control your phone
 - [lemaiwo/btp-dynamic-multiagent-app](https://github.com/lemaiwo/btp-dynamic-multiagent-app) - 
 - [jfilak/sapcli](https://github.com/jfilak/sapcli) - Command Line Interface for interaction with SAP tools
@@ -356,7 +357,7 @@
 - [Koimsurai/Arke](https://github.com/Koimsurai/Arke) - A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.
 - [mauriciolauffer/sap-btp-cf-helloworld-rust](https://github.com/mauriciolauffer/sap-btp-cf-helloworld-rust) - Simple example to deploy and run Rust apps in SAP BTP Cloud Foundry
 - [oinkvm/oink](https://github.com/oinkvm/oink) - Your computers, working as one. Share keyboard, mouse, trackpad, clipboard, drag and drop and audio across Macs and PCs.
-- [Renly1994/xiaotang-daozai](https://github.com/Renly1994/xiaotang-daozai) - 岛仔 Daozai 是一款用 Rust 构建的 Windows 桌面信息岛。抬眼就能看天气、系统性能、蓝牙电量、音乐歌词、邮件验证码、日程、待办和 AI 额度。内置插件集市，可按需扩展功能。
+- [Renly1994/xiaotang-daozai](https://github.com/Renly1994/xiaotang-daozai) - 岛仔 Daozai｜免费开源的 Windows 桌面灵动岛。看歌词、收消息、复制邮件验证码，把文件拖到岛上暂存。工作台整合日程和待办，还能常驻显示设备电量、系统性能和 AI 额度。支持任务栏停靠、动态皮肤和插件集市。
 - [farion1231/cc-switch](https://github.com/farion1231/cc-switch) - A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
 - [tonyantony300/dashbeam](https://github.com/tonyantony300/dashbeam) - Share files nearby and beyond.
 - [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) - Hundreds of models & providers. One command to find what runs on your hardware.
@@ -392,6 +393,8 @@
 
 ## TypeScript 
 
+- [EthanYoQ/Pagekin](https://github.com/EthanYoQ/Pagekin) - 书童 Pagekin，免费 AI 小说写作软件，适合长篇小说和网文写作。Free, open-source AI novel writing software for Windows and macOS. 用章节蓝图、人物时间线和伏笔追踪推进连载，支持续写、审稿和修稿。作品存在本机，模型自行配置。Pagekin (formerly AI Novel Writer) helps you plan a
+- [linjiejim/ohmwork](https://github.com/linjiejim/ohmwork) - 交互式电子电路学堂：用可以动手拨弄的仿真学电路
 - [williansaez/abap-adt-mcp](https://github.com/williansaez/abap-adt-mcp) - ABAP development from Claude and other MCP hosts: read and write source, transports, unit tests, ATC, dumps, debugger. Multi-system, with server-side guard rails.
 - [abapify/adt-cli](https://github.com/abapify/adt-cli) - ABAP-relevant JS packages
 - [davidmonterocrespo24/velxio](https://github.com/davidmonterocrespo24/velxio) - Emulate Arduino, ESP32 & Raspberry Pi. in your browser. Write code, compile, and run on 19 real boards — Arduino Uno, ESP32, ESP32-C3, Raspberry Pi Pico, Raspberry Pi 3, and more. No hardware, no clou
