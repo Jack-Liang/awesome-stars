@@ -353,6 +353,7 @@
 
 ## Rust 
 
+- [ryanbreen/breenix](https://github.com/ryanbreen/breenix) - A POSIX operating system written from scratch in Rust, for ARM64 and x86-64
 - [Ray-lea/Argus](https://github.com/Ray-lea/Argus) - 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
 - [Koimsurai/Arke](https://github.com/Koimsurai/Arke) - A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.
 - [mauriciolauffer/sap-btp-cf-helloworld-rust](https://github.com/mauriciolauffer/sap-btp-cf-helloworld-rust) - Simple example to deploy and run Rust apps in SAP BTP Cloud Foundry
