@@ -167,6 +167,7 @@
 - [ui](#ui)
 - [v2ray](#v2ray)
 - [vagrant](#vagrant)
+- [vibe-coding](#vibe-coding)
 - [video](#video)
 - [vim](#vim)
 - [vpn](#vpn)
@@ -896,6 +897,7 @@
 
 ## others 
 
+- [ryanbreen/breenix](https://github.com/ryanbreen/breenix) - A POSIX operating system written from scratch in Rust, for ARM64 and x86-64
 - [juanfont/headscale](https://github.com/juanfont/headscale) - An open source, self-hosted implementation of the Tailscale control server
 - [victorizbitskiy/ziyf](https://github.com/victorizbitskiy/ziyf) - ABAP implementation of "In Your Face" VS Code extention for se38 tcode
 - [mauriciolauffer/sap-btp-cf-helloworld-rust](https://github.com/mauriciolauffer/sap-btp-cf-helloworld-rust) - Simple example to deploy and run Rust apps in SAP BTP Cloud Foundry
@@ -1368,6 +1370,10 @@
 ## vagrant 
 
 - [wechris/SAPNW752SP04](https://github.com/wechris/SAPNW752SP04) - Vagrant Box to install SAP NetWeaver AS ABAP 752 SP04 Developer Edition
+
+## vibe-coding 
+
+- [oisee/vibing-steampunk](https://github.com/oisee/vibing-steampunk) - vs-punk: ADT to MCP bridge - Vibe code in ABAP / AMDP
 
 ## video 
 
